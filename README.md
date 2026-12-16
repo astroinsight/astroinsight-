@@ -1,2 +1,3 @@
-# astroinsight-
-My first README 
+Meet Isaac Afolayan who  is passionate about turning the everyday challenges of livestock agrobusiness into practical, workable solutions. He believes insight is only the beginning, what matters is what you can do with it. That is why he focuses on life-hack solutions that farmers and livestock businesses can apply. 
+Behind it all is a clear goal, food that is sustainable and high in quality.
+Whether you're a livestock farmer looking for a fresh approach, a business owner tackling a stubborn production challenge, or someone curious about where good food comes from, you're in the right place. He welcomes conversations, questions and collaborations.
